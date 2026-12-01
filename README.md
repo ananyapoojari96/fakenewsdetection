@@ -1,12 +1,12 @@
 # fakenewsdetection
 Day1-4 AI/ML classification  project 
-##target
+## target
 what we predict true/false
-##task
+## task
 what type of problem classification
-##features
+## features
 what clue do we have<-title text subject date
-##measures
+## measures
 how do you know true false
 
 
